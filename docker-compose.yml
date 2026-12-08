@@ -15,5 +15,5 @@ services:
       DISPLAY_WIDTH: "1450"
       DISPLAY_HEIGHT: "980"
       KEEP_APP_RUNNING: "1"
-      TZ: Asia/Jerusalem
+      TZ: Europe/Vienna
     shm_size: "8gb"
